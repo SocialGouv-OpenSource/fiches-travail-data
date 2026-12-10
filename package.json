@@ -10,7 +10,7 @@
   "types": "build/index.d.ts",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SocialGouv/fiches-travail-data.git"
+    "url": "https://github.com/SocialGouv-OpenSource/fiches-travail-data.git"
   },
   "author": "LionelB <lionel@lumographe.fr>",
   "license": "Apache-2.0",
